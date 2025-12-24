@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tameni Privacy Policy - Learn how we protect your health data and personal information">
+    <title>Privacy Policy - Tameni</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #0175C2;
+            --primary-dark: #015a96;
+            --secondary-color: #34C759;
+            --text-primary: #1d1d1f;
+            --text-secondary: #6e6e73;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f5f5f7;
+            --border-color: #d2d2d7;
+            --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            --shadow-hover: 0 4px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-primary);
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            border-radius: 0 0 30px 30px;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .last-updated {
+            background: var(--bg-primary);
+            padding: 15px 25px;
+            border-radius: 25px;
+            display: inline-block;
+            margin-top: 20px;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            box-shadow: var(--shadow);
+        }
+
+        .content {
+            background: var(--bg-primary);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            margin-bottom: 30px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid var(--bg-secondary);
+        }
+
+        .section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-title::before {
+            content: '';
+            width: 4px;
+            height: 30px;
+            background: var(--primary-color);
+            border-radius: 2px;
+        }
+
+        .section-content {
+            font-size: 1rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+        }
+
+        .section-content p {
+            margin-bottom: 15px;
+        }
+
+        .section-content ul, .section-content ol {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        .section-content li {
+            margin-bottom: 10px;
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            border-left: 4px solid var(--primary-color);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .highlight-box strong {
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .contact-info {
+            background: var(--bg-secondary);
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        .contact-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .contact-info a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        .contact-info a:hover {
+            opacity: 0.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: var(--shadow-hover);
+            transition: all 0.3s;
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: var(--primary-dark);
+            transform: translateY(-5px);
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .container {
+                padding: 10px;
+            }
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Tameni - Privacy Policy</h1>
+        <p>Your health data security is our top priority</p>
+        <div class="last-updated">
+            <strong>Last Updated:</strong> December 2025
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">1. Introduction</h2>
+                <div class="section-content">
+                    <p>
+                        Welcome to Tameni ("we," "our," or "us"). We are committed to protecting your privacy and ensuring the security of your personal health information (PHI). This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application and services.
+                    </p>
+                    <p>
+                        By using Tameni, you agree to the collection and use of information in accordance with this policy. We comply with the Egyptian Personal Data Protection Law (Law 151/2020) and HIPAA (Health Insurance Portability and Accountability Act) regulations where applicable.
+                    </p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">2. Information We Collect</h2>
+                <div class="section-content">
+                    <h3 style="color: var(--text-primary); margin: 20px 0 10px 0;">2.1 Personal Information</h3>
+                    <ul>
+                        <li><strong>Account Information:</strong> Name, email address, phone number, date of birth, national ID</li>
+                        <li><strong>Profile Data:</strong> Profile photo, gender, address, emergency contact information</li>
+                        <li><strong>Authentication Data:</strong> Username, password (encrypted), authentication tokens</li>
+                    </ul>
+
+                    <h3 style="color: var(--text-primary); margin: 20px 0 10px 0;">2.2 Health Information (PHI)</h3>
+                    <ul>
+                        <li><strong>Lab Test Results:</strong> Medical test results, test dates, test types, values, and interpretations</li>
+                        <li><strong>Medical Documents:</strong> Scanned lab reports, medical documents uploaded via OCR technology</li>
+                        <li><strong>Health Metrics:</strong> Historical health data, trends, and statistics</li>
+                        <li><strong>Family Health Data:</strong> Information about family members you add to your account</li>
+                    </ul>
+
+                    <h3 style="color: var(--text-primary); margin: 20px 0 10px 0;">2.3 Technical Information</h3>
+                    <ul>
+                        <li><strong>Device Information:</strong> Device type, operating system, unique device identifiers</li>
+                        <li><strong>Usage Data:</strong> App usage patterns, features accessed, interaction logs</li>
+                        <li><strong>Location Data:</strong> General location (if permitted) for service optimization</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">3. How We Use Your Information</h2>
+                <div class="section-content">
+                    <p>We use the collected information for the following purposes:</p>
+                    <ul>
+                        <li><strong>Service Provision:</strong> To provide, maintain, and improve our health management services</li>
+                        <li><strong>OCR Processing:</strong> To extract and process text from scanned lab documents using AI technology</li>
+                        <li><strong>Data Management:</strong> To organize, store, and display your lab test results and health data</li>
+                        <li><strong>Family Features:</strong> To enable family member management and shared health tracking</li>
+                        <li><strong>Notifications:</strong> To send you important updates, reminders, and alerts about your health data</li>
+                        <li><strong>Security:</strong> To authenticate users, prevent fraud, and ensure account security</li>
+                        <li><strong>Analytics:</strong> To analyze app usage and improve user experience (using anonymized data)</li>
+                        <li><strong>Legal Compliance:</strong> To comply with applicable laws, regulations, and legal processes</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">4. Data Security <span class="badge">HIPAA Compliant</span></h2>
+                <div class="section-content">
+                    <div class="highlight-box">
+                        <strong>🔒 Enterprise-Grade Security</strong>
+                        We implement multiple layers of security to protect your sensitive health information.
+                    </div>
+                    <h3 style="color: var(--text-primary); margin: 20px 0 10px 0;">4.1 Technical Safeguards</h3>
+                    <ul>
+                        <li><strong>Encryption:</strong> All data in transit is encrypted using TLS/HTTPS. Data at rest is encrypted using AES-256 encryption</li>
+                        <li><strong>Secure Authentication:</strong> Multi-factor authentication support, secure token management, automatic session expiration</li>
+                        <li><strong>Access Controls:</strong> Role-based access control, unique user IDs, secure password requirements</li>
+                        <li><strong>Audit Logs:</strong> Comprehensive logging of all data access and modifications</li>
+                    </ul>
+
+                    <h3 style="color: var(--text-primary); margin: 20px 0 10px 0;">4.2 Physical Safeguards</h3>
+                    <ul>
+                        <li>Secure data centers with controlled physical access</li>
+                        <li>Regular security assessments and penetration testing</li>
+                        <li>Backup storage with encryption and physical security</li>
+                    </ul>
+
+                    <h3 style="color: var(--text-primary); margin: 20px 0 10px 0;">4.3 Administrative Safeguards</h3>
+                    <ul>
+                        <li>Privacy policies and procedures</li>
+                        <li>Workforce training on data protection</li>
+                        <li>Incident response plans</li>
+                        <li>Business Associate Agreements (BAAs) with all vendors</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">5. Data Sharing and Disclosure</h2>
+                <div class="section-content">
+                    <p>We do not sell your personal health information. We may share your information only in the following circumstances:</p>
+                    <ul>
+                        <li><strong>With Your Consent:</strong> When you explicitly authorize us to share your data</li>
+                        <li><strong>Service Providers:</strong> With trusted third-party service providers who assist in operating our app (all bound by BAAs and strict confidentiality agreements)</li>
+                        <li><strong>Legal Requirements:</strong> When required by law, court order, or government regulation</li>
+                        <li><strong>Emergency Situations:</strong> To protect the health and safety of you or others</li>
+                        <li><strong>Business Transfers:</strong> In connection with a merger, acquisition, or sale of assets (with user notification)</li>
+                    </ul>
+                    <div class="highlight-box">
+                        <strong>⚠️ Important:</strong> We never share your health data for marketing purposes or with advertisers.
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">6. Your Rights <span class="badge">GDPR & Law 151 Compliant</span></h2>
+                <div class="section-content">
+                    <p>Under Egyptian Personal Data Protection Law (151/2020) and applicable regulations, you have the following rights:</p>
+                    <ul>
+                        <li><strong>Right to Access:</strong> Request a copy of all personal data we hold about you</li>
+                        <li><strong>Right to Rectification:</strong> Correct, edit, or update inaccurate personal data</li>
+                        <li><strong>Right to Deletion:</strong> Request deletion of your personal data and account</li>
+                        <li><strong>Right to Withdraw Consent:</strong> Withdraw consent for data processing (subject to legal requirements)</li>
+                        <li><strong>Right to Data Portability:</strong> Request your data in a portable format</li>
+                        <li><strong>Right to Object:</strong> Object to certain types of data processing</li>
+                        <li><strong>Right to Breach Notification:</strong> Be notified of any data breach affecting your information (free of charge)</li>
+                    </ul>
+                    <p style="margin-top: 15px;">
+                        <strong>Note:</strong> Exercising certain rights may incur a fee (not exceeding EGP 20,000) as per Law 151, except for breach notifications which are free.
+                    </p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">7. Data Retention</h2>
+                <div class="section-content">
+                    <p>We retain your personal health information for as long as necessary to:</p>
+                    <ul>
+                        <li>Provide our services to you</li>
+                        <li>Comply with legal obligations (medical records retention requirements)</li>
+                        <li>Resolve disputes and enforce agreements</li>
+                    </ul>
+                    <p>When you delete your account, we will:</p>
+                    <ul>
+                        <li>Anonymize or delete your personal data within 30 days</li>
+                        <li>Retain anonymized data for analytics and service improvement</li>
+                        <li>Maintain certain records as required by law (e.g., medical records)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">8. Third-Party Services</h2>
+                <div class="section-content">
+                    <p>Our app integrates with the following third-party services:</p>
+                    <ul>
+                        <li><strong>Firebase:</strong> For authentication, cloud storage, and push notifications</li>
+                        <li><strong>Google Services:</strong> For Google Sign-In authentication</li>
+                        <li><strong>OCR Services:</strong> For document scanning and text extraction</li>
+                        <li><strong>Cloud Hosting:</strong> HIPAA-compliant cloud infrastructure</li>
+                    </ul>
+                    <p>All third-party services are bound by Business Associate Agreements (BAAs) and comply with applicable data protection regulations.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">9. Children's Privacy</h2>
+                <div class="section-content">
+                    <p>Tameni is not intended for children under 18 years of age. We do not knowingly collect personal information from children. If you are a parent or guardian and believe your child has provided us with personal information, please contact us immediately.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">10. International Data Transfers</h2>
+                <div class="section-content">
+                    <p>Your data may be processed and stored in servers located outside Egypt. We ensure that:</p>
+                    <ul>
+                        <li>All data transfers comply with applicable data protection laws</li>
+                        <li>Appropriate safeguards are in place (encryption, BAAs, etc.)</li>
+                        <li>Data is stored in HIPAA-compliant facilities</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">11. Changes to This Privacy Policy</h2>
+                <div class="section-content">
+                    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by:</p>
+                    <ul>
+                        <li>Posting the new Privacy Policy in the app</li>
+                        <li>Sending you an email notification</li>
+                        <li>Displaying a prominent notice in the app</li>
+                    </ul>
+                    <p>Your continued use of the app after changes become effective constitutes acceptance of the updated policy.</p>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact Us</h3>
+                <p>If you have questions about this Privacy Policy or wish to exercise your rights, please contact us:</p>
+                <p>
+                    <strong>Email:</strong> <a href="mailto:privacy@tameni.com">privacy@tameni.com</a><br>
+                    <strong>Data Protection Officer:</strong> <a href="mailto:dpo@tameni.com">dpo@tameni.com</a>
+                </p>
+                <p style="margin-top: 15px; font-size: 0.9rem;">
+                    We will respond to your inquiry within 30 days as required by law.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Tameni. All rights reserved.</p>
+        <p style="margin-top: 5px;">Protecting your health data with enterprise-grade security</p>
+    </footer>
+
+    <div class="back-to-top" id="backToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        ↑
+    </div>
+
+    <script>
+        // Back to top button visibility
+        window.addEventListener('scroll', function() {
+            const backToTop = document.getElementById('backToTop');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
